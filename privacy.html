@@ -23,10 +23,10 @@ ul{padding-left:22px;margin:8px 0}</style>
 </head>
 <body>
 <main>
-<nav><span aria-current="page">English</span><a href="uk/privacy.html" hreflang="uk" lang="uk">Українська</a><a href="terms.html">Terms of Use</a></nav>
+<nav><span aria-current="page">English</span><a href="uk/privacy.html" hreflang="uk" lang="uk">Українська</a><a href="de/privacy.html" hreflang="de" lang="de">Deutsch</a><a href="pl/privacy.html" hreflang="pl" lang="pl">Polski</a><a href="terms.html">Terms of Use</a></nav>
 <h1>Privacy Policy</h1>
 <article>
-<p>NotiKeep: Notification History. Effective date: 26 October 2026.</p>
+<p>NotiKeep: Notification History. Effective date: 3 November 2026.</p>
 <p>Developer: Rudoy Vladislav. Contact: <a href="mailto:notikeep96@gmail.com">notikeep96@gmail.com</a>.</p>
 <h2>In short</h2>
 <ul>
@@ -56,14 +56,14 @@ ul{padding-left:22px;margin:8px 0}</style>
 <li>Pro status: whether Pro is confirmed on this phone, when Google Play last confirmed it, when it stopped confirming it, whether Pro was ever confirmed on this phone, and when you closed the notice that Google Play didn’t confirm Pro. Nothing from the purchase itself, such as an order number or payment details.</li>
 <li>Free version counters: how many of the free views of deleted messages and free media file opens you have used, and when the free version started on this phone.</li>
 <li>Purchase library log: Google Play’s purchase library, which NotiKeep uses, keeps a technical log of its own events in NotiKeep’s storage (for example phone model, country, mobile carrier and language). It contains no notification text or payment details. NotiKeep has no internet access, so this log isn’t sent anywhere.</li>
-<li>The names of apps that posted notifications, and service information such as counters, the time of the last check and why Android stopped NotiKeep. Service information contains no notification text.</li>
+<li>The names of apps that posted notifications, and service information such as counters, the time of the last check and why Android stopped NotiKeep. Service information contains no notification text. While an export, a backup or saving to the gallery is running, NotiKeep also keeps the address of the file being written, so that an unfinished file can be deleted after a crash.</li>
 <li>Set-aside copies: if the history couldn’t be opened and you chose to start a fresh history, the old encrypted history is set aside in a separate folder on the phone together with its media copies and previews. Media copies that no longer belong to any history are set aside the same way. They stay there until you delete them in Settings → Data → “Set-aside copies of old history”.</li>
 </ul>
 <h2>How your data is protected</h2>
 <ul>
 <li>The notification history, including recent searches and checksums, is encrypted. The key is protected by the Android Keystore.</li>
 <li>Media copies and their previews, settings and service information (including the WhatsApp folder you chose) are kept in NotiKeep’s private storage on the phone, which other apps can’t open, but they aren’t separately encrypted.</li>
-<li>Android cloud backup and device-to-device transfer are turned off for NotiKeep, so Android doesn’t copy your data to Google Drive or to a new phone.</li>
+<li>Android cloud backup and device-to-device transfer are turned off for NotiKeep, so Android doesn’t copy your data to Google Drive or to a new phone. You can move it yourself with a NotiKeep backup (Pro).</li>
 <li>If you turn on the NotiKeep lock, your fingerprint, face, PIN, pattern or password is checked by Android. NotiKeep never receives them.</li>
 <li>NotiKeep’s logs don’t contain notification text.</li>
 <li>NotiKeep’s own notifications about deleted messages may show the sender’s or chat’s name, unless the NotiKeep lock is on. They never show the message text. Android may keep these notifications in its own notification history.</li>
@@ -78,19 +78,28 @@ ul{padding-left:22px;margin:8px 0}</style>
 <li>Checksums are deleted 7 days after the message was last shown in a notification.</li>
 <li>“Withdraw consent” stops saving right away. You can also delete all history, media copies and set-aside copies at the same time.</li>
 <li>Set-aside copies are kept until you delete them.</li>
-<li>When you uninstall NotiKeep, Android deletes all its data from the phone, including media copies and set-aside copies. Files you exported, backed up or shared to other apps stay where you saved or sent them.</li>
+<li>When you uninstall NotiKeep, Android deletes all its data from the phone, including media copies and set-aside copies. Files you exported, backed up, saved to the gallery or shared to other apps stay where you saved or sent them.</li>
+</ul>
+<h2>Export, backup and saving to the gallery</h2>
+<p>These are Pro features, and they work only when you start them.</p>
+<ul>
+<li>Export (TXT, CSV or JSON, optionally with media copies in a ZIP file) and saving media to the gallery create files that aren’t encrypted. Anyone who gets such a file can read everything in it. Media saved to the gallery go to NotiKeep folders inside Pictures, Movies, Music or Download, together with their file names, and other apps that have access to your photos or files can see them. These files stay after you clear the history in NotiKeep or uninstall NotiKeep.</li>
+<li>A backup is one file with your notification history: notifications and messages, sender and chat names, technical identifiers, app names, what NotiKeep noticed about messages (deleted, edited, dismissed) and the earlier text of edited messages, favorites and pinned chats, and, if you choose, copies of WhatsApp media with their file names, sizes, dates and where they were in the WhatsApp folder. It doesn’t include your settings, which apps to keep, recent searches, counters, the checksums of messages you deleted from NotiKeep, or the Pro status.</li>
+<li>The backup is encrypted with AES-256-GCM using a key made from your password (PBKDF2-HMAC-SHA256, 600,000 iterations). NotiKeep doesn’t store the password, and we don’t know it: without it the backup can’t be opened, and how well it is protected depends on how strong the password is. If you let your password manager save it when Android offers to, the password manager keeps it. While the backup is being created, the password is kept only in the phone’s memory and isn’t written to a file or a log.</li>
+<li>NotiKeep writes the backup straight to the place you choose, without an unencrypted copy on the phone. If creating a backup or an export is cancelled or fails, NotiKeep deletes the unfinished file or, where that isn’t possible, empties it; if neither works, NotiKeep tells you where the file stayed.</li>
+<li>“Restore from backup” adds the history from a backup to this phone, including messages you deleted from NotiKeep after the backup was made. Temporary files used while restoring are deleted when it ends, or the next time NotiKeep starts if restoring was interrupted.</li>
 </ul>
 <h2>When data leaves your phone</h2>
 <p>Only when you do it yourself:</p>
 <ul>
-<li>Export and backup: you choose what to export and where to save it.</li>
+<li>Export, backup and saving to the gallery: you choose what to save and where.</li>
 <li>“Share” and “Open in another app”: the text or file you select goes to the app you pick.</li>
 <li>“Copy”: the text you copy goes to Android’s clipboard, marked as sensitive.</li>
 <li>“Copy details”: NotiKeep copies the phone model, Android version, app version, saving status and service counters (for example, how often Android stopped NotiKeep) to the clipboard, without notification text or names. You decide where to paste them.</li>
 </ul>
 <p>After that, the privacy policy of the app or service that receives the data applies.</p>
 <h2>Internet and third parties</h2>
-<p>NotiKeep has no internet access. Purchases are handled by the Google Play app, which uses its own internet connection. The developer doesn’t sell or share your data and doesn’t receive your notifications, messages or media copies. The developer receives only what you email yourself, your rating and review if you leave them on Google Play, and the crash statistics from Google Play described below.</p>
+<p>NotiKeep has no internet access. Purchases are handled by the Google Play app, which uses its own internet connection. To show new emoji correctly, NotiKeep asks Google Play services on your phone for the standard emoji font. Google Play services may download this font over its own internet connection and keep a log of the request under Google’s privacy policy. The request doesn’t include your notifications, messages or media. The developer doesn’t sell or share your data and doesn’t receive your notifications, messages or media copies. The developer receives only what you email yourself, your rating and review if you leave them on Google Play, and the crash statistics from Google Play described below.</p>
 <h2>Purchases</h2>
 <p>NotiKeep Pro is a one-time purchase through Google Play. The payment is handled by Google Play under Google’s privacy policy. NotiKeep doesn’t receive your payment details: it asks Google Play on this phone whether the Google account in Google Play has bought Pro and checks the answer on the phone.</p>
 <h2>Rating on Google Play</h2>
