@@ -26,7 +26,7 @@ ul{padding-left:22px;margin:8px 0}</style>
 <nav><span aria-current="page">English</span><a href="uk/privacy.html" hreflang="uk" lang="uk">Українська</a><a href="de/privacy.html" hreflang="de" lang="de">Deutsch</a><a href="pl/privacy.html" hreflang="pl" lang="pl">Polski</a><a href="es/privacy.html" hreflang="es" lang="es">Español</a><a href="pt/privacy.html" hreflang="pt" lang="pt">Português</a><a href="terms.html">Terms of Use</a></nav>
 <h1>Privacy Policy</h1>
 <article>
-<p>Pingkept: Notification History. Effective date: 12 November 2026.</p>
+<p>Pingkept: Notification History. Effective date: 16 November 2026.</p>
 <p>Developer: Rudoy Vladislav. Contact: <a href="mailto:pingkept@gmail.com">pingkept@gmail.com</a>.</p>
 <h2>In short</h2>
 <ul>
@@ -62,7 +62,8 @@ ul{padding-left:22px;margin:8px 0}</style>
 <h2>How your data is protected</h2>
 <ul>
 <li>The notification history, including recent searches and checksums, is encrypted. The key is protected by the Android Keystore.</li>
-<li>Media copies and their previews, settings and service information (including the WhatsApp folder you chose) are kept in Pingkept’s private storage on the phone, which other apps can’t open, but they aren’t separately encrypted.</li>
+<li>Media copies and their previews are encrypted on the phone (AES-256-GCM); the key is kept inside the encrypted notification history. Copies saved by versions before 1.1.0 are encrypted in the background when the battery and free storage aren’t low, so this can take some time; until then they are kept in Pingkept’s private storage, which other apps can’t open, but aren’t separately encrypted. Damaged copy files and media in set-aside copies stay as they were and may not be encrypted.</li>
+<li>Settings and service information (including the WhatsApp folder you chose) are kept in Pingkept’s private storage on the phone, which other apps can’t open, but they aren’t separately encrypted.</li>
 <li>Android cloud backup and device-to-device transfer are turned off for Pingkept, so Android doesn’t copy your data to Google Drive or to a new phone. You can move it yourself with a Pingkept backup (Pro).</li>
 <li>If you turn on the Pingkept lock, your fingerprint, face, PIN, pattern or password is checked by Android. Pingkept never receives them.</li>
 <li>Pingkept’s logs don’t contain notification text.</li>

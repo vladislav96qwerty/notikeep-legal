@@ -26,7 +26,7 @@ ul{padding-left:22px;margin:8px 0}</style>
 <nav><a href="../privacy.html" hreflang="en" lang="en">English</a><a href="../uk/privacy.html" hreflang="uk" lang="uk">Українська</a><a href="../de/privacy.html" hreflang="de" lang="de">Deutsch</a><a href="../pl/privacy.html" hreflang="pl" lang="pl">Polski</a><a href="../es/privacy.html" hreflang="es" lang="es">Español</a><span aria-current="page">Português</span><a href="terms.html">Termos de Uso</a></nav>
 <h1>Política de Privacidade</h1>
 <article>
-<p>Pingkept: Notification History. Data de vigência: 12 de novembro de 2026.</p>
+<p>Pingkept: Notification History. Data de vigência: 16 de novembro de 2026.</p>
 <p>Desenvolvedor: Rudoy Vladislav. Contato: <a href="mailto:pingkept@gmail.com">pingkept@gmail.com</a>.</p>
 <h2>Em resumo</h2>
 <ul>
@@ -62,7 +62,8 @@ ul{padding-left:22px;margin:8px 0}</style>
 <h2>Como seus dados são protegidos</h2>
 <ul>
 <li>O histórico de notificações, incluindo as pesquisas recentes e as somas de verificação, é criptografado. A chave é protegida pelo Android Keystore.</li>
-<li>As cópias de mídia e as miniaturas delas, as configurações e as informações de serviço (incluindo a pasta do WhatsApp que você escolheu) ficam no armazenamento privado do Pingkept no telefone, que outros apps não podem abrir, mas não são criptografadas separadamente.</li>
+<li>As cópias de mídia e as miniaturas delas são criptografadas no telefone (AES-256-GCM); a chave fica dentro do histórico de notificações criptografado. As cópias salvas por versões anteriores à 1.1.0 são criptografadas em segundo plano quando a bateria e o espaço livre não estão baixos, então isso pode levar algum tempo; até lá, elas ficam no armazenamento privado do Pingkept, que outros apps não podem abrir, mas não são criptografadas separadamente. Arquivos de cópia danificados e mídias nas cópias guardadas à parte ficam como estavam e podem não estar criptografados.</li>
+<li>As configurações e as informações de serviço (incluindo a pasta do WhatsApp que você escolheu) ficam no armazenamento privado do Pingkept no telefone, que outros apps não podem abrir, mas não são criptografadas separadamente.</li>
 <li>O backup do Android na nuvem e a transferência de um dispositivo para outro estão desativados para o Pingkept, então o Android não copia seus dados para o Google Drive nem para um telefone novo. Você mesmo pode transferi-los com um backup do Pingkept (Pro).</li>
 <li>Se você ativar o bloqueio do Pingkept, o Android verifica sua impressão digital, seu rosto, seu PIN, seu padrão ou sua senha. O Pingkept nunca os recebe.</li>
 <li>Os registros do Pingkept não contêm texto de notificações.</li>
